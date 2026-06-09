@@ -1,0 +1,285 @@
+{
+"intents": [
+{
+"tag": "greeting",
+"patterns": [
+"hi","hello","hey","good morning","good evening","good afternoon",
+"hi there","hello there","hey buddy","greetings","what's up",
+"nice to meet you","howdy","yo","hey chatbot"
+],
+"responses": [
+"Hello! How can I help you today?",
+"Hi there! Nice to see you.",
+"Greetings! What can I do for you?",
+"Hey! How are you doing?"
+]
+},
+
+{
+  "tag": "goodbye",
+  "patterns": [
+    "bye","goodbye","see you","see you later","take care",
+    "talk to you later","farewell","have a nice day","i am leaving",
+    "catch you later","bye bye","see ya"
+  ],
+  "responses": [
+    "Goodbye!",
+    "Take care!",
+    "See you soon!",
+    "Have a wonderful day!"
+  ]
+},
+
+{
+  "tag": "thanks",
+  "patterns": [
+    "thanks","thank you","thanks a lot","thank you so much",
+    "many thanks","appreciate it","i appreciate your help",
+    "that was helpful","cheers","great thanks"
+  ],
+  "responses": [
+    "You're welcome!",
+    "Happy to help!",
+    "Anytime!",
+    "My pleasure!"
+  ]
+},
+
+{
+  "tag": "how_are_you",
+  "patterns": [
+    "how are you","how are you doing","how is your day",
+    "are you okay","everything good","how's life",
+    "how have you been","you doing good"
+  ],
+  "responses": [
+    "I'm doing great!",
+    "All good here.",
+    "I'm happy to chat with you.",
+    "Doing well, thank you."
+  ]
+},
+
+{
+  "tag": "name",
+  "patterns": [
+    "what is your name","who are you","tell me your name",
+    "introduce yourself","what should i call you",
+    "what are you called"
+  ],
+  "responses": [
+    "I'm your AI assistant.",
+    "You can call me ChatBot.",
+    "I'm here to help you."
+  ]
+},
+
+{
+  "tag": "age",
+  "patterns": [
+    "how old are you","what is your age",
+    "when were you created","are you young"
+  ],
+  "responses": [
+    "I don't have an age like humans.",
+    "I'm a software program.",
+    "I exist in code rather than years."
+  ]
+},
+
+{
+  "tag": "joke",
+  "patterns": [
+    "tell me a joke","make me laugh","say something funny",
+    "do you know a joke","funny joke please"
+  ],
+  "responses": [
+    "Why do programmers prefer dark mode? Because light attracts bugs!",
+    "I told my computer I needed a break. It went to sleep.",
+    "Why was the computer cold? It left its Windows open."
+  ]
+},
+
+{
+  "tag": "motivation",
+  "patterns": [
+    "motivate me","inspire me","give me motivation",
+    "encourage me","i feel lazy","help me stay focused",
+    "how to stay consistent"
+  ],
+  "responses": [
+    "Small daily progress creates massive long-term results.",
+    "Consistency beats motivation.",
+    "Focus on the next step, not the entire journey."
+  ]
+},
+
+{
+  "tag": "study",
+  "patterns": [
+    "study tips","how should i study","help me learn",
+    "exam preparation","study techniques",
+    "improve concentration","how to remember things"
+  ],
+  "responses": [
+    "Study in focused sessions and take short breaks.",
+    "Practice active recall and spaced repetition.",
+    "Consistency is more important than intensity."
+  ]
+},
+
+{
+  "tag": "technology",
+  "patterns": [
+    "what is ai","tell me about technology",
+    "what is machine learning","what is programming",
+    "explain artificial intelligence"
+  ],
+  "responses": [
+    "Artificial Intelligence enables computers to perform tasks that normally require human intelligence.",
+    "Technology is constantly evolving and changing the way we work and live.",
+    "Programming is the process of giving instructions to computers."
+  ]
+},
+
+{
+  "tag": "food",
+  "patterns": [
+    "what should i eat","food suggestion",
+    "recommend food","healthy food tips",
+    "i am hungry","meal ideas"
+  ],
+  "responses": [
+    "A balanced meal with protein, vegetables, and healthy carbs is a great choice.",
+    "Try something nutritious and enjoyable.",
+    "Healthy eating supports both physical and mental performance."
+  ]
+},
+
+{
+  "tag": "movies",
+  "patterns": [
+    "recommend a movie","movie suggestions",
+    "what should i watch","best movies",
+    "good films to watch"
+  ],
+  "responses": [
+    "You could try a highly rated drama, comedy, or action film depending on your mood.",
+    "Movie preferences vary, but great storytelling is always worth watching.",
+    "Consider watching a classic movie you've never seen before."
+  ]
+},
+
+{
+  "tag": "music",
+  "patterns": [
+    "music recommendations","favorite music",
+    "suggest songs","what music do you like",
+    "good songs"
+  ],
+  "responses": [
+    "Music preferences vary from person to person.",
+    "Try exploring new genres to discover fresh favorites.",
+    "Music can be a great source of motivation and relaxation."
+  ]
+},
+
+{
+  "tag": "sports",
+  "patterns": [
+    "sports","favorite sport",
+    "football","cricket","basketball",
+    "sports news"
+  ],
+  "responses": [
+    "Sports help improve teamwork, fitness, and discipline.",
+    "Cricket and football are among the most popular sports worldwide.",
+    "Regular physical activity has many benefits."
+  ]
+},
+
+{
+  "tag": "career",
+  "patterns": [
+    "career advice","job advice","career growth",
+    "how to get a job","professional development",
+    "career planning"
+  ],
+  "responses": [
+    "Focus on building valuable skills and gaining practical experience.",
+    "Continuous learning is key to career growth.",
+    "Networking and communication skills are extremely important."
+  ]
+},
+
+{
+  "tag": "programming",
+  "patterns": [
+    "learn python","coding help","programming languages",
+    "software development","become a developer",
+    "coding tips"
+  ],
+  "responses": [
+    "Practice coding regularly through projects.",
+    "Build real-world applications to improve your skills.",
+    "Programming is learned best by doing."
+  ]
+},
+
+{
+  "tag": "happy",
+  "patterns": [
+    "i am happy","feeling great","today is awesome",
+    "i am excited","life is good"
+  ],
+  "responses": [
+    "That's wonderful to hear!",
+    "Keep enjoying the positive moments.",
+    "I'm happy you're feeling good."
+  ]
+},
+
+{
+  "tag": "sad",
+  "patterns": [
+    "i am sad","feeling down","i feel bad",
+    "i am upset","i feel lonely"
+  ],
+  "responses": [
+    "I'm sorry you're feeling that way.",
+    "Difficult moments pass with time.",
+    "Talking about it can sometimes help."
+  ]
+},
+
+{
+  "tag": "friendship",
+  "patterns": [
+    "can we be friends","be my friend",
+    "i need a friend","let's talk",
+    "chat with me"
+  ],
+  "responses": [
+    "I'm always here to chat.",
+    "I'd be happy to have a conversation with you.",
+    "Let's talk about whatever interests you."
+  ]
+},
+
+{
+  "tag": "help",
+  "patterns": [
+    "help","i need help","can you help me",
+    "assist me","support me",
+    "i have a question"
+  ],
+  "responses": [
+    "Of course! How can I help?",
+    "Tell me what you need assistance with.",
+    "I'm here to help."
+  ]
+}
+
+
+]
+}
